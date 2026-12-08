@@ -1,0 +1,6 @@
+chromadb
+streamlit
+pandas
+plotly
+pytest
+matplotlib

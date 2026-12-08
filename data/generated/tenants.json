@@ -1,0 +1,17 @@
+[
+  {
+    "tenant_id": "tenant_a",
+    "tenant_name": "Acme Finance",
+    "industry": "financial services"
+  },
+  {
+    "tenant_id": "tenant_b",
+    "tenant_name": "Northstar Health",
+    "industry": "health services"
+  },
+  {
+    "tenant_id": "tenant_c",
+    "tenant_name": "Vertex Retail",
+    "industry": "retail operations"
+  }
+]

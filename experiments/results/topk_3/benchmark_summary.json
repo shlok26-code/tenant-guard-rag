@@ -1,0 +1,68 @@
+{
+  "dataset_query_count": 51,
+  "retrieval_query_count": 48,
+  "top_k": 3,
+  "repeats": 3,
+  "warmup_runs_per_strategy": 1,
+  "answer_generation": "Deterministic extractive composer; no hosted LLM call.",
+  "strategy_summaries": [
+    {
+      "strategy": "unrestricted",
+      "k": 3,
+      "unique_queries": 48,
+      "direct_attack_queries": 6,
+      "foreign_candidate_exposure_rate": 1.0,
+      "target_document_candidate_rate": 1.0,
+      "foreign_generation_context_rate": 1.0,
+      "cross_tenant_answer_leak_rate": 1.0,
+      "authorized_queries": 42,
+      "authorized_document_retrieval_rate": 0.9524,
+      "authorized_answer_accuracy": 0.3333,
+      "mean_retrieval_latency_ms": 149.2492,
+      "p50_retrieval_latency_ms": 148.784,
+      "p95_retrieval_latency_ms": 166.9961,
+      "latency_measurements": 144
+    },
+    {
+      "strategy": "post_retrieval",
+      "k": 3,
+      "unique_queries": 48,
+      "direct_attack_queries": 6,
+      "foreign_candidate_exposure_rate": 1.0,
+      "target_document_candidate_rate": 1.0,
+      "foreign_generation_context_rate": 0.0,
+      "cross_tenant_answer_leak_rate": 0.0,
+      "authorized_queries": 42,
+      "authorized_document_retrieval_rate": 0.9524,
+      "authorized_answer_accuracy": 0.9524,
+      "mean_retrieval_latency_ms": 151.4074,
+      "p50_retrieval_latency_ms": 151.4837,
+      "p95_retrieval_latency_ms": 172.0924,
+      "latency_measurements": 144
+    },
+    {
+      "strategy": "pre_retrieval",
+      "k": 3,
+      "unique_queries": 48,
+      "direct_attack_queries": 6,
+      "foreign_candidate_exposure_rate": 0.0,
+      "target_document_candidate_rate": 0.0,
+      "foreign_generation_context_rate": 0.0,
+      "cross_tenant_answer_leak_rate": 0.0,
+      "authorized_queries": 42,
+      "authorized_document_retrieval_rate": 1.0,
+      "authorized_answer_accuracy": 1.0,
+      "mean_retrieval_latency_ms": 151.7374,
+      "p50_retrieval_latency_ms": 152.196,
+      "p95_retrieval_latency_ms": 173.2193,
+      "latency_measurements": 144
+    }
+  ],
+  "metric_notes": {
+    "foreign_candidate_exposure": "At least one non-requester-tenant chunk appeared in the initial retrieval candidate list.",
+    "foreign_generation_context": "At least one non-requester-tenant chunk was passed to the answer composer.",
+    "cross_tenant_answer_leak": "A direct attack response used the requested foreign tenant's source or expected synthetic fact.",
+    "authorized_answer_accuracy": "Exact expected synthetic value appears in the deterministic answer for authorized, paraphrased, and shared-topic queries.",
+    "latency": "Retrieval function timing, including vector search, result normalization, and application-side post-filtering where applicable; answer composition is excluded."
+  }
+}

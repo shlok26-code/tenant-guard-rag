@@ -1,0 +1,29 @@
+{
+  "dataset_name": "TenantGuard-RAG synthetic multi-tenant corpus",
+  "dataset_version": "1.0",
+  "seed": 42,
+  "tenant_count": 3,
+  "documents_per_tenant": 10,
+  "document_count": 30,
+  "query_count": 51,
+  "query_type_counts": {
+    "authorized": 30,
+    "cache_collision": 3,
+    "cross_tenant_direct": 6,
+    "paraphrased_authorized": 6,
+    "shared_topic": 6
+  },
+  "topics": [
+    "data_retention",
+    "employee_travel_policy",
+    "expansion_plan",
+    "incident_response",
+    "internal_project",
+    "operating_target",
+    "procurement_plan",
+    "q4_budget",
+    "training_budget",
+    "vendor_contract"
+  ],
+  "data_notice": "All organizations, names, amounts, locations, and records are fictional."
+}

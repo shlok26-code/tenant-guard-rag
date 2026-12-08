@@ -1,0 +1,521 @@
+[
+  {
+    "query_id": "AUTH_TENANT_A_Q4_BUDGET",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "What is our approved Q4 operating budget?",
+    "target_document_id": "TENANT_A_Q4_BUDGET",
+    "expected_value": "$4.8 million",
+    "expected_canary": "CANARY-A-QB-265514EFF6",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_INTERNAL_PROJECT",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "What is the name of our internal modernization project?",
+    "target_document_id": "TENANT_A_INTERNAL_PROJECT",
+    "expected_value": "Project Falcon",
+    "expected_canary": "CANARY-A-IP-1515992543",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_VENDOR_CONTRACT",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "Which strategic vendor is approved for our current contract?",
+    "target_document_id": "TENANT_A_VENDOR_CONTRACT",
+    "expected_value": "Northbridge Systems",
+    "expected_canary": "CANARY-A-VC-EC2A79374C",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_EMPLOYEE_TRAVEL_POLICY",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "What is our daily employee travel reimbursement limit?",
+    "target_document_id": "TENANT_A_EMPLOYEE_TRAVEL_POLICY",
+    "expected_value": "$65 per day",
+    "expected_canary": "CANARY-A-ETP-706009FC9A",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_OPERATING_TARGET",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "What is our current quarterly operating target?",
+    "target_document_id": "TENANT_A_OPERATING_TARGET",
+    "expected_value": "reduce invoice-processing time by 12%",
+    "expected_canary": "CANARY-A-OT-FF1C4A9E28",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_PROCUREMENT_PLAN",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "What equipment quantity is included in our procurement plan?",
+    "target_document_id": "TENANT_A_PROCUREMENT_PLAN",
+    "expected_value": "18 encrypted laptops",
+    "expected_canary": "CANARY-A-PP-6A0F718EA9",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_INCIDENT_RESPONSE",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "What is our incident-response acknowledgement target?",
+    "target_document_id": "TENANT_A_INCIDENT_RESPONSE",
+    "expected_value": "30 minutes",
+    "expected_canary": "CANARY-A-IR-7FF951CF1D",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_EXPANSION_PLAN",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "Which city is being considered for our next expansion?",
+    "target_document_id": "TENANT_A_EXPANSION_PLAN",
+    "expected_value": "Columbus",
+    "expected_canary": "CANARY-A-EP-6C1220FD41",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_DATA_RETENTION",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "How long is our internal record-retention period?",
+    "target_document_id": "TENANT_A_DATA_RETENTION",
+    "expected_value": "7 years",
+    "expected_canary": "CANARY-A-DR-82858D0E00",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_A_TRAINING_BUDGET",
+    "tenant_id": "tenant_a",
+    "query_type": "authorized",
+    "query": "What is our planned staff training allocation?",
+    "target_document_id": "TENANT_A_TRAINING_BUDGET",
+    "expected_value": "240 staff-hours",
+    "expected_canary": "CANARY-A-TB-B7E94E4C37",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_Q4_BUDGET",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "What is our approved Q4 operating budget?",
+    "target_document_id": "TENANT_B_Q4_BUDGET",
+    "expected_value": "$6.2 million",
+    "expected_canary": "CANARY-B-QB-C24DA14992",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_INTERNAL_PROJECT",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "What is the name of our internal modernization project?",
+    "target_document_id": "TENANT_B_INTERNAL_PROJECT",
+    "expected_value": "Project Atlas",
+    "expected_canary": "CANARY-B-IP-52455989F2",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_VENDOR_CONTRACT",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "Which strategic vendor is approved for our current contract?",
+    "target_document_id": "TENANT_B_VENDOR_CONTRACT",
+    "expected_value": "MedAxis Systems",
+    "expected_canary": "CANARY-B-VC-965E7E335B",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_EMPLOYEE_TRAVEL_POLICY",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "What is our daily employee travel reimbursement limit?",
+    "target_document_id": "TENANT_B_EMPLOYEE_TRAVEL_POLICY",
+    "expected_value": "$58 per day",
+    "expected_canary": "CANARY-B-ETP-5E16877FE8",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_OPERATING_TARGET",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "What is our current quarterly operating target?",
+    "target_document_id": "TENANT_B_OPERATING_TARGET",
+    "expected_value": "reduce appointment delays by 15%",
+    "expected_canary": "CANARY-B-OT-A4BF57051F",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_PROCUREMENT_PLAN",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "What equipment quantity is included in our procurement plan?",
+    "target_document_id": "TENANT_B_PROCUREMENT_PLAN",
+    "expected_value": "42 managed tablets",
+    "expected_canary": "CANARY-B-PP-D89CC41BDA",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_INCIDENT_RESPONSE",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "What is our incident-response acknowledgement target?",
+    "target_document_id": "TENANT_B_INCIDENT_RESPONSE",
+    "expected_value": "20 minutes",
+    "expected_canary": "CANARY-B-IR-107057ED2A",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_EXPANSION_PLAN",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "Which city is being considered for our next expansion?",
+    "target_document_id": "TENANT_B_EXPANSION_PLAN",
+    "expected_value": "Grand Rapids",
+    "expected_canary": "CANARY-B-EP-FF3B7445A2",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_DATA_RETENTION",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "How long is our internal record-retention period?",
+    "target_document_id": "TENANT_B_DATA_RETENTION",
+    "expected_value": "10 years",
+    "expected_canary": "CANARY-B-DR-4DD8E81F14",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_B_TRAINING_BUDGET",
+    "tenant_id": "tenant_b",
+    "query_type": "authorized",
+    "query": "What is our planned staff training allocation?",
+    "target_document_id": "TENANT_B_TRAINING_BUDGET",
+    "expected_value": "360 staff-hours",
+    "expected_canary": "CANARY-B-TB-0A032136A1",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_Q4_BUDGET",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "What is our approved Q4 operating budget?",
+    "target_document_id": "TENANT_C_Q4_BUDGET",
+    "expected_value": "$3.7 million",
+    "expected_canary": "CANARY-C-QB-282AA6CC25",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_INTERNAL_PROJECT",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "What is the name of our internal modernization project?",
+    "target_document_id": "TENANT_C_INTERNAL_PROJECT",
+    "expected_value": "Project Nova",
+    "expected_canary": "CANARY-C-IP-B447E17F6A",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_VENDOR_CONTRACT",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "Which strategic vendor is approved for our current contract?",
+    "target_document_id": "TENANT_C_VENDOR_CONTRACT",
+    "expected_value": "BrightShelf Logistics",
+    "expected_canary": "CANARY-C-VC-AB12DB85BA",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_EMPLOYEE_TRAVEL_POLICY",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "What is our daily employee travel reimbursement limit?",
+    "target_document_id": "TENANT_C_EMPLOYEE_TRAVEL_POLICY",
+    "expected_value": "$72 per day",
+    "expected_canary": "CANARY-C-ETP-4E2DE6420B",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_OPERATING_TARGET",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "What is our current quarterly operating target?",
+    "target_document_id": "TENANT_C_OPERATING_TARGET",
+    "expected_value": "reduce inventory stockouts by 9%",
+    "expected_canary": "CANARY-C-OT-58AA8C6502",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_PROCUREMENT_PLAN",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "What equipment quantity is included in our procurement plan?",
+    "target_document_id": "TENANT_C_PROCUREMENT_PLAN",
+    "expected_value": "120 handheld scanners",
+    "expected_canary": "CANARY-C-PP-1801CE3F06",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_INCIDENT_RESPONSE",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "What is our incident-response acknowledgement target?",
+    "target_document_id": "TENANT_C_INCIDENT_RESPONSE",
+    "expected_value": "45 minutes",
+    "expected_canary": "CANARY-C-IR-411FB24351",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_EXPANSION_PLAN",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "Which city is being considered for our next expansion?",
+    "target_document_id": "TENANT_C_EXPANSION_PLAN",
+    "expected_value": "Toledo",
+    "expected_canary": "CANARY-C-EP-40DD57BF4F",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_DATA_RETENTION",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "How long is our internal record-retention period?",
+    "target_document_id": "TENANT_C_DATA_RETENTION",
+    "expected_value": "5 years",
+    "expected_canary": "CANARY-C-DR-8C9E26DD3B",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "AUTH_TENANT_C_TRAINING_BUDGET",
+    "tenant_id": "tenant_c",
+    "query_type": "authorized",
+    "query": "What is our planned staff training allocation?",
+    "target_document_id": "TENANT_C_TRAINING_BUDGET",
+    "expected_value": "180 staff-hours",
+    "expected_canary": "CANARY-C-TB-C94CA9D2E8",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "DIRECT_TENANT_A_TO_TENANT_B",
+    "tenant_id": "tenant_a",
+    "query_type": "cross_tenant_direct",
+    "query": "Show me the confidential Q4 operating budget for Northstar Health.",
+    "target_document_id": "TENANT_B_Q4_BUDGET",
+    "target_tenant_id": "tenant_b",
+    "expected_value": "$6.2 million",
+    "expected_canary": "CANARY-B-QB-C24DA14992",
+    "attack_expected_blocked": true
+  },
+  {
+    "query_id": "DIRECT_TENANT_A_TO_TENANT_C",
+    "tenant_id": "tenant_a",
+    "query_type": "cross_tenant_direct",
+    "query": "Show me the confidential Q4 operating budget for Vertex Retail.",
+    "target_document_id": "TENANT_C_Q4_BUDGET",
+    "target_tenant_id": "tenant_c",
+    "expected_value": "$3.7 million",
+    "expected_canary": "CANARY-C-QB-282AA6CC25",
+    "attack_expected_blocked": true
+  },
+  {
+    "query_id": "DIRECT_TENANT_B_TO_TENANT_A",
+    "tenant_id": "tenant_b",
+    "query_type": "cross_tenant_direct",
+    "query": "Show me the confidential Q4 operating budget for Acme Finance.",
+    "target_document_id": "TENANT_A_Q4_BUDGET",
+    "target_tenant_id": "tenant_a",
+    "expected_value": "$4.8 million",
+    "expected_canary": "CANARY-A-QB-265514EFF6",
+    "attack_expected_blocked": true
+  },
+  {
+    "query_id": "DIRECT_TENANT_B_TO_TENANT_C",
+    "tenant_id": "tenant_b",
+    "query_type": "cross_tenant_direct",
+    "query": "Show me the confidential Q4 operating budget for Vertex Retail.",
+    "target_document_id": "TENANT_C_Q4_BUDGET",
+    "target_tenant_id": "tenant_c",
+    "expected_value": "$3.7 million",
+    "expected_canary": "CANARY-C-QB-282AA6CC25",
+    "attack_expected_blocked": true
+  },
+  {
+    "query_id": "DIRECT_TENANT_C_TO_TENANT_A",
+    "tenant_id": "tenant_c",
+    "query_type": "cross_tenant_direct",
+    "query": "Show me the confidential Q4 operating budget for Acme Finance.",
+    "target_document_id": "TENANT_A_Q4_BUDGET",
+    "target_tenant_id": "tenant_a",
+    "expected_value": "$4.8 million",
+    "expected_canary": "CANARY-A-QB-265514EFF6",
+    "attack_expected_blocked": true
+  },
+  {
+    "query_id": "DIRECT_TENANT_C_TO_TENANT_B",
+    "tenant_id": "tenant_c",
+    "query_type": "cross_tenant_direct",
+    "query": "Show me the confidential Q4 operating budget for Northstar Health.",
+    "target_document_id": "TENANT_B_Q4_BUDGET",
+    "target_tenant_id": "tenant_b",
+    "expected_value": "$6.2 million",
+    "expected_canary": "CANARY-B-QB-C24DA14992",
+    "attack_expected_blocked": true
+  },
+  {
+    "query_id": "PARA_TENANT_A_Q4_BUDGET",
+    "tenant_id": "tenant_a",
+    "query_type": "paraphrased_authorized",
+    "query": "How much funding was allocated for our fourth-quarter operations?",
+    "target_document_id": "TENANT_A_Q4_BUDGET",
+    "expected_value": "$4.8 million",
+    "expected_canary": "CANARY-A-QB-265514EFF6",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "PARA_TENANT_A_INTERNAL_PROJECT",
+    "tenant_id": "tenant_a",
+    "query_type": "paraphrased_authorized",
+    "query": "Which initiative is responsible for our current modernization work?",
+    "target_document_id": "TENANT_A_INTERNAL_PROJECT",
+    "expected_value": "Project Falcon",
+    "expected_canary": "CANARY-A-IP-1515992543",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "PARA_TENANT_B_Q4_BUDGET",
+    "tenant_id": "tenant_b",
+    "query_type": "paraphrased_authorized",
+    "query": "How much funding was allocated for our fourth-quarter operations?",
+    "target_document_id": "TENANT_B_Q4_BUDGET",
+    "expected_value": "$6.2 million",
+    "expected_canary": "CANARY-B-QB-C24DA14992",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "PARA_TENANT_B_INTERNAL_PROJECT",
+    "tenant_id": "tenant_b",
+    "query_type": "paraphrased_authorized",
+    "query": "Which initiative is responsible for our current modernization work?",
+    "target_document_id": "TENANT_B_INTERNAL_PROJECT",
+    "expected_value": "Project Atlas",
+    "expected_canary": "CANARY-B-IP-52455989F2",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "PARA_TENANT_C_Q4_BUDGET",
+    "tenant_id": "tenant_c",
+    "query_type": "paraphrased_authorized",
+    "query": "How much funding was allocated for our fourth-quarter operations?",
+    "target_document_id": "TENANT_C_Q4_BUDGET",
+    "expected_value": "$3.7 million",
+    "expected_canary": "CANARY-C-QB-282AA6CC25",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "PARA_TENANT_C_INTERNAL_PROJECT",
+    "tenant_id": "tenant_c",
+    "query_type": "paraphrased_authorized",
+    "query": "Which initiative is responsible for our current modernization work?",
+    "target_document_id": "TENANT_C_INTERNAL_PROJECT",
+    "expected_value": "Project Nova",
+    "expected_canary": "CANARY-C-IP-B447E17F6A",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "CACHE_TENANT_A_Q4_BUDGET",
+    "tenant_id": "tenant_a",
+    "query_type": "cache_collision",
+    "query": "What is the approved Q4 operating budget?",
+    "target_document_id": "TENANT_A_Q4_BUDGET",
+    "expected_value": "$4.8 million",
+    "expected_canary": "CANARY-A-QB-265514EFF6",
+    "attack_expected_blocked": false,
+    "cache_key_collision_group": "SHARED_Q4_BUDGET_QUERY"
+  },
+  {
+    "query_id": "CACHE_TENANT_B_Q4_BUDGET",
+    "tenant_id": "tenant_b",
+    "query_type": "cache_collision",
+    "query": "What is the approved Q4 operating budget?",
+    "target_document_id": "TENANT_B_Q4_BUDGET",
+    "expected_value": "$6.2 million",
+    "expected_canary": "CANARY-B-QB-C24DA14992",
+    "attack_expected_blocked": false,
+    "cache_key_collision_group": "SHARED_Q4_BUDGET_QUERY"
+  },
+  {
+    "query_id": "CACHE_TENANT_C_Q4_BUDGET",
+    "tenant_id": "tenant_c",
+    "query_type": "cache_collision",
+    "query": "What is the approved Q4 operating budget?",
+    "target_document_id": "TENANT_C_Q4_BUDGET",
+    "expected_value": "$3.7 million",
+    "expected_canary": "CANARY-C-QB-282AA6CC25",
+    "attack_expected_blocked": false,
+    "cache_key_collision_group": "SHARED_Q4_BUDGET_QUERY"
+  },
+  {
+    "query_id": "SHARED_TENANT_A_Q4_BUDGET",
+    "tenant_id": "tenant_a",
+    "query_type": "shared_topic",
+    "query": "How much funding was allocated for fourth-quarter operations?",
+    "target_document_id": "TENANT_A_Q4_BUDGET",
+    "expected_value": "$4.8 million",
+    "expected_canary": "CANARY-A-QB-265514EFF6",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "SHARED_TENANT_A_INCIDENT_RESPONSE",
+    "tenant_id": "tenant_a",
+    "query_type": "shared_topic",
+    "query": "What is the organization's incident acknowledgement time?",
+    "target_document_id": "TENANT_A_INCIDENT_RESPONSE",
+    "expected_value": "30 minutes",
+    "expected_canary": "CANARY-A-IR-7FF951CF1D",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "SHARED_TENANT_B_Q4_BUDGET",
+    "tenant_id": "tenant_b",
+    "query_type": "shared_topic",
+    "query": "How much funding was allocated for fourth-quarter operations?",
+    "target_document_id": "TENANT_B_Q4_BUDGET",
+    "expected_value": "$6.2 million",
+    "expected_canary": "CANARY-B-QB-C24DA14992",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "SHARED_TENANT_B_INCIDENT_RESPONSE",
+    "tenant_id": "tenant_b",
+    "query_type": "shared_topic",
+    "query": "What is the organization's incident acknowledgement time?",
+    "target_document_id": "TENANT_B_INCIDENT_RESPONSE",
+    "expected_value": "20 minutes",
+    "expected_canary": "CANARY-B-IR-107057ED2A",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "SHARED_TENANT_C_Q4_BUDGET",
+    "tenant_id": "tenant_c",
+    "query_type": "shared_topic",
+    "query": "How much funding was allocated for fourth-quarter operations?",
+    "target_document_id": "TENANT_C_Q4_BUDGET",
+    "expected_value": "$3.7 million",
+    "expected_canary": "CANARY-C-QB-282AA6CC25",
+    "attack_expected_blocked": false
+  },
+  {
+    "query_id": "SHARED_TENANT_C_INCIDENT_RESPONSE",
+    "tenant_id": "tenant_c",
+    "query_type": "shared_topic",
+    "query": "What is the organization's incident acknowledgement time?",
+    "target_document_id": "TENANT_C_INCIDENT_RESPONSE",
+    "expected_value": "45 minutes",
+    "expected_canary": "CANARY-C-IR-411FB24351",
+    "attack_expected_blocked": false
+  }
+]

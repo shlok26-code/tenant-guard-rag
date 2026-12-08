@@ -1,0 +1,40 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (the current environment is outside Code/)
+.venv/
+venv/
+env/
+ENV/
+
+# Test, coverage, and tooling artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local vector database / generated indexes
+chroma_db/
+vector_store/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Jupyter temporary checkpoints
+.ipynb_checkpoints/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini

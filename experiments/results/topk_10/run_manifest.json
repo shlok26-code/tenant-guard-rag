@@ -1,0 +1,8 @@
+{
+  "project": "TenantGuard-RAG",
+  "top_k": 10,
+  "repeats": 3,
+  "indexed_chunk_count": 30,
+  "query_file": "C:\\Users\\mynam\\Downloads\\Um_dearborn\\TenantGuard\\Project\\Code\\data\\generated\\queries.json",
+  "output_directory": "experiments\\results\\topk_10"
+}

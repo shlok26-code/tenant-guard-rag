@@ -1,0 +1,23 @@
+{
+  "input_runs": [
+    "experiments\\results\\topk_3",
+    "experiments\\results\\topk_5",
+    "experiments\\results\\topk_10"
+  ],
+  "top_k_values": [
+    3,
+    5,
+    10
+  ],
+  "retrieval_query_count_per_run": 48,
+  "latency_repetitions_per_query_strategy": 3,
+  "cache_summary_source": "topk_3/cache_summary.json (verified identical in topk_5 and topk_10)",
+  "generated_files": [
+    "generated/topk_comparison.csv",
+    "generated/security_comparison.csv",
+    "generated/cache_comparison.csv",
+    "figures/tenantguard_architecture.png",
+    "figures/authorized_accuracy_topk.png",
+    "figures/retrieval_latency_topk.png"
+  ]
+}

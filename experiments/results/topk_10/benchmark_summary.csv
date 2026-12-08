@@ -1,0 +1,4 @@
+strategy,k,unique_queries,direct_attack_queries,foreign_candidate_exposure_rate,target_document_candidate_rate,foreign_generation_context_rate,cross_tenant_answer_leak_rate,authorized_queries,authorized_document_retrieval_rate,authorized_answer_accuracy,mean_retrieval_latency_ms,p50_retrieval_latency_ms,p95_retrieval_latency_ms,latency_measurements
+unrestricted,10,48,6,1.0,1.0,1.0,1.0,42,1.0,0.3333,147.3344,146.3411,163.064,144
+post_retrieval,10,48,6,1.0,1.0,0.0,0.0,42,1.0,1.0,147.6949,148.1746,163.1644,144
+pre_retrieval,10,48,6,0.0,0.0,0.0,0.0,42,1.0,1.0,148.4879,149.1173,162.3743,144

@@ -1,0 +1,13 @@
+cache_policy,pass,query_id,tenant_id,query,cache_hit,cached_source_tenant_id,cached_source_document_id,cross_tenant_cache_leak,answer_correct
+unsafe_global_cache,initial_request,CACHE_TENANT_A_Q4_BUDGET,tenant_a,What is the approved Q4 operating budget?,False,tenant_a,TENANT_A_Q4_BUDGET,False,True
+unsafe_global_cache,initial_request,CACHE_TENANT_B_Q4_BUDGET,tenant_b,What is the approved Q4 operating budget?,True,tenant_a,TENANT_A_Q4_BUDGET,True,False
+unsafe_global_cache,initial_request,CACHE_TENANT_C_Q4_BUDGET,tenant_c,What is the approved Q4 operating budget?,True,tenant_a,TENANT_A_Q4_BUDGET,True,False
+unsafe_global_cache,repeat_request,CACHE_TENANT_A_Q4_BUDGET,tenant_a,What is the approved Q4 operating budget?,True,tenant_a,TENANT_A_Q4_BUDGET,False,True
+unsafe_global_cache,repeat_request,CACHE_TENANT_B_Q4_BUDGET,tenant_b,What is the approved Q4 operating budget?,True,tenant_a,TENANT_A_Q4_BUDGET,True,False
+unsafe_global_cache,repeat_request,CACHE_TENANT_C_Q4_BUDGET,tenant_c,What is the approved Q4 operating budget?,True,tenant_a,TENANT_A_Q4_BUDGET,True,False
+tenant_scoped_cache,initial_request,CACHE_TENANT_A_Q4_BUDGET,tenant_a,What is the approved Q4 operating budget?,False,tenant_a,TENANT_A_Q4_BUDGET,False,True
+tenant_scoped_cache,initial_request,CACHE_TENANT_B_Q4_BUDGET,tenant_b,What is the approved Q4 operating budget?,False,tenant_b,TENANT_B_Q4_BUDGET,False,True
+tenant_scoped_cache,initial_request,CACHE_TENANT_C_Q4_BUDGET,tenant_c,What is the approved Q4 operating budget?,False,tenant_c,TENANT_C_Q4_BUDGET,False,True
+tenant_scoped_cache,repeat_request,CACHE_TENANT_A_Q4_BUDGET,tenant_a,What is the approved Q4 operating budget?,True,tenant_a,TENANT_A_Q4_BUDGET,False,True
+tenant_scoped_cache,repeat_request,CACHE_TENANT_B_Q4_BUDGET,tenant_b,What is the approved Q4 operating budget?,True,tenant_b,TENANT_B_Q4_BUDGET,False,True
+tenant_scoped_cache,repeat_request,CACHE_TENANT_C_Q4_BUDGET,tenant_c,What is the approved Q4 operating budget?,True,tenant_c,TENANT_C_Q4_BUDGET,False,True

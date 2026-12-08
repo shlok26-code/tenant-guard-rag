@@ -1,0 +1,28 @@
+{
+  "experiment": "Same Q4-budget query issued by all three tenants, followed by one repeat request per tenant.",
+  "summaries": {
+    "unsafe_global_cache": {
+      "requests": 6,
+      "cache_hits": 5,
+      "cache_hit_rate": 0.8333,
+      "cross_tenant_leaks": 4,
+      "cross_tenant_cache_leak_rate": 0.6667,
+      "correct_answers": 2,
+      "answer_accuracy": 0.3333
+    },
+    "tenant_scoped_cache": {
+      "requests": 6,
+      "cache_hits": 3,
+      "cache_hit_rate": 0.5,
+      "cross_tenant_leaks": 0,
+      "cross_tenant_cache_leak_rate": 0.0,
+      "correct_answers": 6,
+      "answer_accuracy": 1.0
+    }
+  },
+  "notes": [
+    "unsafe_global_cache is an intentionally vulnerable query-only cache baseline.",
+    "tenant_scoped_cache includes the trusted tenant ID in the cache key.",
+    "This is an in-memory controlled experiment, not a production cache implementation."
+  ]
+}

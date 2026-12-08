@@ -1,0 +1,4 @@
+strategy,direct_attack_queries,queries_with_foreign_candidates,queries_with_foreign_context,queries_with_answer_leak
+unrestricted,6,6,6,6
+post_retrieval,6,6,0,0
+pre_retrieval,6,0,0,0
